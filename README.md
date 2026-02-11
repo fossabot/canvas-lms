@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmateen-sayed-psl%2Fcanvas-lms.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmateen-sayed-psl%2Fcanvas-lms?ref=badge_shield)
+
 Canvas LMS
 ======
 
@@ -16,3 +18,7 @@ on our wiki.
 
  * [Quick Start](http://github.com/instructure/canvas-lms/wiki/Quick-Start)
  * [Production Start](http://github.com/instructure/canvas-lms/wiki/Production-Start)
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fmateen-sayed-psl%2Fcanvas-lms.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fmateen-sayed-psl%2Fcanvas-lms?ref=badge_large)
